@@ -3,9 +3,7 @@ message: "If you use this code or these results, please cite the article and thi
 title: "Reproduction package for: When does the variogram reveal site fidelity? Directional coherence and detectability in central-place foragers"
 type: software
 version: "1.0"
-license: 
-  - MIT
-  - CC-BY-4.0
+license: MIT
 authors:
   - family-names: "Sepúlveda-Palma"
     given-names: "Lorena"
