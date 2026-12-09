@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this archive."
+title: "Reproduction package for: When does the variogram reveal site fidelity? Directional coherence and detectability in central-place foragers"
+type: software
+version: "1.0"
+license: 
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: "Sepúlveda-Palma"
+    given-names: "Lorena"
+    orcid: "https://orcid.org/0009-0006-4522-419X"
+    affiliation: "Departamento de Física, Universidad de Concepción, Concepción, Chile"
+  - family-names: "Ormazábal"
+    given-names: "Ignacio"
+    orcid: "https://orcid.org/0000-0002-1275-4788"
+    affiliation: "Departamento de Física, Universidad de Concepción, Concepción, Chile; Computational Research in Social Science Laboratory, Universidad del Desarrollo, Santiago, Chile"
+preferred-citation:
+  type: article
+  title: "When does the variogram reveal site fidelity? Directional coherence and detectability in central-place foragers"
+  authors:
+    - family-names: "Sepúlveda-Palma"
+      given-names: "Lorena"
+    - family-names: "Ormazábal"
+      given-names: "Ignacio"
+  year: 2026

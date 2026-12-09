@@ -1,0 +1,26 @@
+# Identity of model/
+#
+# The model code is execution-identical to the code used for the production runs. Comments referring to
+# internal notes and the run plans not reported in this article were removed. Re-simulating the reference
+# replicates from their seeds reproduces the published sha256 fingerprints of the production outputs (see
+# reproduce/verify_crossplatform.py).
+#
+# Files of model/ that differ from the production code:
+#   model/escenarios.py: the run blocks not reported in this article were removed from the production and pilot plans, the index k of each configuration (which fixes its seeds) is now explicit, and comments referring to internal notes were removed.
+#   model/bee.py: comments referring to internal notes were removed.
+#   model/config.py: comments referring to internal notes were removed.
+#   model/flower_patch.py: comments referring to internal notes were removed.
+#   model/hive.py: comments referring to internal notes were removed.
+#   model/recorder.py: comments referring to internal notes were removed.
+#   model/simulation.py: comments referring to internal notes were removed.
+#   model/states.py: comments referring to internal notes were removed.
+#
+# Every file except model/escenarios.py has the same executable code as the production file: the same
+# abstract syntax tree without docstrings and the same code tokens (only comments and docstrings changed).
+# model/escenarios.py is not AST-identical (the run blocks not reported in this article were removed); its
+# guarantee is that the reduced plans generate exactly the same tasks of this article (configuration and
+# seed) as the original plans. Seeds were assigned within a larger run plan; gaps in the sequence correspond
+# to runs not reported in this article.
+#
+# Production code: tag produccion-v2.1 of the private working repository (commit 0f118132245e34714cd513c87483ee01fdca7ec3).
+# To verify: python reproduce/verify_crossplatform.py --set full

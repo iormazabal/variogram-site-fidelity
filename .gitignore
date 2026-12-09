@@ -1,0 +1,18 @@
+# Outputs that a user regenerates (full path): point BEES_OUTPUTS at a folder such as outputs_regen/
+# so that they do not mix with the tables of the package in outputs/.
+outputs_regen/
+outputs_*/
+regenerated/
+# Production replicates (about 72 GB) and third-party data: never versioned here.
+data/raw/*/*/
+!data/raw/*/manifiestos/
+data/derived/
+data/external/*/
+*.npz
+# Python and system
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+verify_report*.json

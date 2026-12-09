@@ -1,0 +1,9 @@
+modo,esc,n_replicas,abeja_pasos_fuera,abeja_pasos_total
+incremental,C-a,10,177160088,300000000
+incremental,C-b,10,174652391,300000000
+incremental,C-b-E,10,178286187,300000000
+incremental,Rinf-I1,20,354317395,600000000
+instant,C-a,10,223982333,300000000
+instant,C-b,10,217161226,300000000
+instant,C-b-E,10,225101197,300000000
+instant,Rinf-I1,25,559953985,750000000

@@ -1,0 +1,4 @@
+ciclo,viaje,start,end,start_siguiente,T,duracion_viaje,estado_salida,origen,resultado,giro_x,giro_y,giro_t,giro_dist_euclid,giro_dist_cheb,r2_coincide_registro,max_cheb_registro,viaje_con_forrajeo,forrajeo_t,forrajeo_x,forrajeo_y,pasos_foraging,descubrimiento
+0,545,20018,20055,20057,39,37,searching uninformed,sin_informacion,busqueda_fallida,-7,-3,20048,7.615773105863909,7,True,7,False,-1,,,0,
+1,546,20057,20094,20096,39,37,searching uninformed,sin_informacion,busqueda_fallida,-2,10,20084,10.198039027185569,10,True,10,False,-1,,,0,
+2,547,20096,20132,20134,38,36,searching uninformed,sin_informacion,busqueda_fallida,5,-7,20125,8.602325267042627,7,True,7,False,-1,,,0,

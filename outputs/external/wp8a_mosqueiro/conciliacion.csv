@@ -1,0 +1,41 @@
+grupo,cantidad,valor,en_IC_6.1±0.3,filas
+a,media de Persistence por fila,2.859442548350398,False,todas
+a,"media ponderada por racha, ΣS/Σn",2.7695716395864105,False,todas
+b,r̂ = 1 − Σn/ΣS = 1 − 1/⟨L⟩ (principal),0.6389333333333334,False,todas
+b,r̂ = ΣL/Σ(L+1) por racha,0.734717868338558,False,todas
+b,r̂ = media por fila de L_i/(L_i+1),0.6442067197052991,False,todas
+c,por abeja (alimentadores y días agregados): media de ΣS/Σn,2.955460140556102,False,todas
+c,por abeja: media de Σ returnTrips,15.756302521008404,False,todas
+c,por abeja × día (alimentadores agregados): media de ΣS/Σn,3.0462317653107127,False,todas
+c,por abeja × día: media de Σ returnTrips,3.7955465587044532,False,todas
+c,abejas de más de un día (95): media de Persistence,2.851323706377858,False,todas
+c,abejas de más de un día: ΣS/Σn,2.764797507788162,False,todas
+c,filas con TotalObs ≥ 2 (417): media de Persistence,3.6130295763389286,False,todas
+c,filas con TotalObs ≥ 2: ΣS/Σn,3.358267716535433,False,todas
+c,media de TotalObs por fila,4.156996587030717,False,todas
+c,"TotalObs ponderada por visitas, ΣT²/ΣT",7.676518883415435,False,todas
+c,"Persistence ponderada por visitas, ΣP·T/ΣT",4.781314997263273,False,todas
+c,"Persistence ponderada por retornos, ΣP·S/ΣS",5.743911111111111,False,todas
+c,"returnTrips ponderada por retornos, ΣS²/ΣS",6.5818666666666665,False,todas
+c,"⟨L²⟩/⟨L⟩ por racha, rachas iguales en cada fila (cota inferior)",5.743911111111111,False,todas
+c,"⟨L²⟩/⟨L⟩ por racha, una racha larga por fila (cota superior)",6.166933333333334,True,todas
+a,media de Persistence por fila,2.6116666666666664,False,sin_dias_133_141
+a,"media ponderada por racha, ΣS/Σn",2.508637236084453,False,sin_dias_133_141
+b,r̂ = 1 − Σn/ΣS = 1 − 1/⟨L⟩ (principal),0.6013771996939556,False,sin_dias_133_141
+b,r̂ = ΣL/Σ(L+1) por racha,0.7149890590809628,False,sin_dias_133_141
+b,r̂ = media por fila de L_i/(L_i+1),0.635970202554427,False,sin_dias_133_141
+c,por abeja (alimentadores y días agregados): media de ΣS/Σn,2.5883639564366967,False,sin_dias_133_141
+c,por abeja: media de Σ returnTrips,11.56637168141593,False,sin_dias_133_141
+c,por abeja × día (alimentadores agregados): media de ΣS/Σn,2.777868014785823,False,sin_dias_133_141
+c,por abeja × día: media de Σ returnTrips,3.580821917808219,False,sin_dias_133_141
+c,abejas de más de un día (87): media de Persistence,2.6204248366013068,False,sin_dias_133_141
+c,abejas de más de un día: ΣS/Σn,2.516460905349794,False,sin_dias_133_141
+c,filas con TotalObs ≥ 2 (319): media de Persistence,3.222988505747127,False,sin_dias_133_141
+c,filas con TotalObs ≥ 2: ΣS/Σn,2.965,False,sin_dias_133_141
+c,media de TotalObs por fila,3.9681818181818183,False,sin_dias_133_141
+c,"TotalObs ponderada por visitas, ΣT²/ΣT",7.119129438717067,False,sin_dias_133_141
+c,"Persistence ponderada por visitas, ΣP·T/ΣT",4.1516513936617025,False,sin_dias_133_141
+c,"Persistence ponderada por retornos, ΣP·S/ΣS",5.010966590155573,False,sin_dias_133_141
+c,"returnTrips ponderada por retornos, ΣS²/ΣS",5.835501147666411,True,sin_dias_133_141
+c,"⟨L²⟩/⟨L⟩ por racha, rachas iguales en cada fila (cota inferior)",5.010966590155573,False,sin_dias_133_141
+c,"⟨L²⟩/⟨L⟩ por racha, una racha larga por fila (cota superior)",5.351951032899771,False,sin_dias_133_141

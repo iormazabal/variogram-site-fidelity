@@ -1,0 +1,5128 @@
+{
+ "plan": "pilot_v2.1",
+ "dataset": "pilot_v2.1",
+ "model_version": "2.1",
+ "tareas": [
+  {
+   "k": 0,
+   "escenario": "Rinf-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1000000,
+   "ruta": "instant_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 0,
+   "escenario": "Rinf-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1000001,
+   "ruta": "instant_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 0,
+   "escenario": "Rinf-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1000002,
+   "ruta": "instant_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 0,
+   "escenario": "Rinf-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1000003,
+   "ruta": "instant_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 0,
+   "escenario": "Rinf-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1000004,
+   "ruta": "instant_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 1,
+   "escenario": "Rk-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1001000,
+   "ruta": "instant_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 1,
+   "escenario": "Rk-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1001001,
+   "ruta": "instant_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 1,
+   "escenario": "Rk-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1001002,
+   "ruta": "instant_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 1,
+   "escenario": "Rk-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1001003,
+   "ruta": "instant_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 1,
+   "escenario": "Rk-I2",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1001004,
+   "ruta": "instant_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 2,
+   "escenario": "Rinf-I0",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1002000,
+   "ruta": "instant_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 2,
+   "escenario": "Rinf-I0",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1002001,
+   "ruta": "instant_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 2,
+   "escenario": "Rinf-I0",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1002002,
+   "ruta": "instant_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 2,
+   "escenario": "Rinf-I0",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1002003,
+   "ruta": "instant_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 2,
+   "escenario": "Rinf-I0",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1002004,
+   "ruta": "instant_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 3,
+   "escenario": "Rinf-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1003000,
+   "ruta": "incremental_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 3,
+   "escenario": "Rinf-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1003001,
+   "ruta": "incremental_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 3,
+   "escenario": "Rinf-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1003002,
+   "ruta": "incremental_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 3,
+   "escenario": "Rinf-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1003003,
+   "ruta": "incremental_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 3,
+   "escenario": "Rinf-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1003004,
+   "ruta": "incremental_N1000/food-infinite_info-I2_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 4,
+   "escenario": "Rk-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1004000,
+   "ruta": "incremental_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 4,
+   "escenario": "Rk-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1004001,
+   "ruta": "incremental_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 4,
+   "escenario": "Rk-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1004002,
+   "ruta": "incremental_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 4,
+   "escenario": "Rk-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1004003,
+   "ruta": "incremental_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 4,
+   "escenario": "Rk-I2",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1004004,
+   "ruta": "incremental_N1000/food-finite_info-I2_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": true,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I2",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 5,
+   "escenario": "Rinf-I0",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1005000,
+   "ruta": "incremental_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 5,
+   "escenario": "Rinf-I0",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1005001,
+   "ruta": "incremental_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 5,
+   "escenario": "Rinf-I0",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1005002,
+   "ruta": "incremental_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 5,
+   "escenario": "Rinf-I0",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1005003,
+   "ruta": "incremental_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 5,
+   "escenario": "Rinf-I0",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1005004,
+   "ruta": "incremental_N1000/food-infinite_info-I0_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I0",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 12,
+   "escenario": "Rinf-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1012000,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 12,
+   "escenario": "Rinf-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1012001,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 12,
+   "escenario": "Rinf-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1012002,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 12,
+   "escenario": "Rinf-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1012003,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 12,
+   "escenario": "Rinf-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1012004,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 13,
+   "escenario": "C-a",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1013000,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 13,
+   "escenario": "C-a",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1013001,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 13,
+   "escenario": "C-a",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1013002,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 13,
+   "escenario": "C-a",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1013003,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 13,
+   "escenario": "C-a",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1013004,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 14,
+   "escenario": "Rinf-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1014000,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 14,
+   "escenario": "Rinf-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1014001,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 14,
+   "escenario": "Rinf-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1014002,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 14,
+   "escenario": "Rinf-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1014003,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 14,
+   "escenario": "Rinf-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1014004,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 15,
+   "escenario": "C-a",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1015000,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 15,
+   "escenario": "C-a",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1015001,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 15,
+   "escenario": "C-a",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1015002,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 15,
+   "escenario": "C-a",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1015003,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 15,
+   "escenario": "C-a",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1015004,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_parche/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_parche",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 16,
+   "escenario": "C-b",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1016000,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 16,
+   "escenario": "C-b",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1016001,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 16,
+   "escenario": "C-b",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1016002,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 16,
+   "escenario": "C-b",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1016003,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 16,
+   "escenario": "C-b",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1016004,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 17,
+   "escenario": "C-b-E",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1017000,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 17,
+   "escenario": "C-b-E",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1017001,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 17,
+   "escenario": "C-b-E",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1017002,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 17,
+   "escenario": "C-b-E",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1017003,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 17,
+   "escenario": "C-b-E",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1017004,
+   "ruta": "instant_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 18,
+   "escenario": "C-b",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1018000,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 18,
+   "escenario": "C-b",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1018001,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 18,
+   "escenario": "C-b",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1018002,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 18,
+   "escenario": "C-b",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1018003,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 18,
+   "escenario": "C-b",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1018004,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 19,
+   "escenario": "C-b-E",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1019000,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 19,
+   "escenario": "C-b-E",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1019001,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 19,
+   "escenario": "C-b-E",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1019002,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 19,
+   "escenario": "C-b-E",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1019003,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 19,
+   "escenario": "C-b-E",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1019004,
+   "ruta": "incremental_N1000/food-infinite_info-I1_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente_ctrl-aleatorio_distancia_euclidiana/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "infinite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 0,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "aleatorio_distancia_euclidiana",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 20,
+   "escenario": "Rk-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 0,
+   "seed": 1020000,
+   "ruta": "instant_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 20,
+   "escenario": "Rk-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 1,
+   "seed": 1020001,
+   "ruta": "instant_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 20,
+   "escenario": "Rk-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 2,
+   "seed": 1020002,
+   "ruta": "instant_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 20,
+   "escenario": "Rk-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 3,
+   "seed": 1020003,
+   "ruta": "instant_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 20,
+   "escenario": "Rk-I1",
+   "modo": "instant",
+   "n_bees": 1000,
+   "grupo": "instant_N1000",
+   "replica": 4,
+   "seed": 1020004,
+   "ruta": "instant_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 1500000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "instant",
+    "resting_mode": "instant",
+    "unload_mode": "instant",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 21,
+   "escenario": "Rk-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 0,
+   "seed": 1021000,
+   "ruta": "incremental_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_000.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 21,
+   "escenario": "Rk-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 1,
+   "seed": 1021001,
+   "ruta": "incremental_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_001.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 21,
+   "escenario": "Rk-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 2,
+   "seed": 1021002,
+   "ruta": "incremental_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_002.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 21,
+   "escenario": "Rk-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 3,
+   "seed": 1021003,
+   "ruta": "incremental_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_003.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  },
+  {
+   "k": 21,
+   "escenario": "Rk-I1",
+   "modo": "incremental",
+   "n_bees": 1000,
+   "grupo": "incremental_N1000",
+   "replica": 4,
+   "seed": 1021004,
+   "ruta": "incremental_N1000/food-finite_info-I1_react-1000_geo-simetrica_dest-disperso_orden-aleatorio_pres-estricto_piz-vigente/replica_004.npz",
+   "config": {
+    "max_steps": 100000,
+    "n_bees": 1000,
+    "hive_position": [
+     0,
+     0
+    ],
+    "patches_centers": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      -10
+     ],
+     [
+      -10,
+      10
+     ],
+     [
+      -10,
+      -10
+     ]
+    ],
+    "patch_side": 8,
+    "food_mode": "finite",
+    "patch_resources": 550000.0,
+    "reactivation_period": 1000,
+    "hive_initial_resources": 100000000.0,
+    "max_search_steps": 30,
+    "max_gather": 15,
+    "alpha": 1.0,
+    "recruitment_enabled": false,
+    "foraging_mode": "incremental",
+    "resting_mode": "incremental",
+    "unload_mode": "incremental",
+    "geometria_parches": "simetrica",
+    "destino_informado": "disperso",
+    "nivel_informacion": "I1",
+    "orden_actualizacion": "aleatorio",
+    "presupuesto_busqueda": "estricto",
+    "pizarra": "vigente",
+    "n_insp": 0,
+    "control_destino": "ninguno",
+    "sigma_B": 0.0,
+    "desfase_o0": 0,
+    "registro_ciclos": true,
+    "registro_eventos": true,
+    "posiciones_dtype": "int16",
+    "posiciones_submuestra": 0,
+    "estados_formato": "codigos",
+    "acumular_ocupacion": false
+   }
+  }
+ ],
+ "git_commit": "e3cdaae87a86d61e7bb0496c00a5c5212e878fac"
+}

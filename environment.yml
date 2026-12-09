@@ -1,0 +1,13 @@
+name: variogram-site-fidelity
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.2
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.2.3
+  - pyarrow=21.0.0
+  - zstandard=0.24.0
+  - matplotlib=3.10.8
+  - openpyxl=3.1.5
+  - pytest=8.4.2

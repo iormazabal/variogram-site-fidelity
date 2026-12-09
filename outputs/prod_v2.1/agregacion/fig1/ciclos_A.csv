@@ -1,0 +1,5 @@
+ciclo,viaje,start,end,start_siguiente,T,duracion_viaje,estado_salida,origen,resultado,destino_x,destino_y,d,parche_destino,T_esperado,cumple_2d_mas_6,forrajeo_en_destino,parche_coincide_cuadrante
+0,725,20015,20041,20045,30,26,searching informed,propio,recolecta,-12,9,12,2,30,True,True,True
+1,726,20045,20073,20077,32,28,searching informed,propio,recolecta,-13,8,13,2,32,True,True,True
+2,727,20077,20097,20101,24,20,searching informed,propio,recolecta,-9,9,9,2,24,True,True,True
+3,728,20101,20125,20129,28,24,searching informed,propio,recolecta,-11,11,11,2,28,True,True,True

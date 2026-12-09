@@ -1,0 +1,4 @@
+comprobacion,cumplen,total
+bloques hasta 30 000 = caché en t_fin < 9000 (≤ 1e-12),65,65
+W ≥ ⌈16·T̄⌉ con T̄ medido,345,345
+"18 / 98 / 23 ventanas en [20 000, 50 000) según W",345,345
